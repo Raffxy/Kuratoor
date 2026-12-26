@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-app: #121212;
+  --bg-surface: #181818;
+  --bg-elevated: #242424;
+  --bg-hover: #2e2e2e;
+  --border-color: #262626;
+  --border-strong: #363636;
+  --text-primary: #f5f5f5;
+  --text-secondary: #d4d4d4;
+  --text-muted: #8a8a8a;
+  color-scheme: dark;
+}
+
+[data-theme="oled"] {
+  --bg-app: #000000;
+  --bg-surface: #0a0a0a;
+  --bg-elevated: #171717;
+  --bg-hover: #242424;
+  --border-color: #1f1f1f;
+  --border-strong: #2e2e2e;
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d4;
+  --text-muted: #7a7a7a;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-app: #f5f5f5;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ececec;
+  --bg-hover: #e0e0e0;
+  --border-color: #d8d8d8;
+  --border-strong: #c2c2c2;
+  --text-primary: #141414;
+  --text-secondary: #2e2e2e;
+  --text-muted: #666666;
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+}
+
+/* Subtle themed scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Frontend build outputs
+dist/
+dist-ssr/
+
+# Rust / Tauri build outputs & generated schemas
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/WixTools/
+
+# Installer & binary artifacts
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+
+# Logs & environment files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.env
+.env.local
+.env.*.local
+*.local
+
+# Temporary caches & test fixtures
+kuratoor_cache/
+.cache/
+tmp/
+temp/
+test-photos/
+dummy-photos/
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
